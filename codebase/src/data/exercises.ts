@@ -184,7 +184,9 @@ export type Variant =
   | 'fthird2'
   | 'foverlap'
   | 'pzigzag'
-  | 'psquare';
+  | 'psquare'
+  | 'psquare2'
+  | 'psquare3';
 
 export type ExerciseType = 'Warming-up' | 'Technisch' | 'Tactisch' | 'Fysiek' | 'Partijvorm';
 
@@ -4185,7 +4187,7 @@ export const EXERCISES: Exercise[] = [
   },
   {
     id: 'psquare',
-    title: 'Passen door het vierkant en diagonaal links',
+    title: 'Passen door het vierkant',
     variant: 'psquare',
     type: 'Technisch',
     phase: 'Aanvallen',

@@ -183,7 +183,7 @@ export function DetailPage() {
               {hasStepToggle && !playing && (
                 <div role="group" aria-label="Fase in de oefening" className="segmented diagram-steps">
                   {diagramSteps.map(([label], i) => (
-                    <button key={label} type="button" aria-pressed={step === i} onClick={() => setStep(i)}>
+                    <button key={`${i}-${label}`} type="button" aria-pressed={step === i} onClick={() => setStep(i)}>
                       {label}
                     </button>
                   ))}

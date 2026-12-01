@@ -1620,7 +1620,7 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
       },
     ],
   },
-  // Passen door het vierkant en diagonaal links
+  // Passen door het vierkant
   psquare: {
     beats: [
       { label: 'Onder speelt recht door het vierkant naar boven en loopt naar de kegel aan zijn linkerkant (links)', ms: 1100, ball: 'p2', moves: { p1: [86, 100], p5: [160, 142] } },
@@ -1631,6 +1631,40 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
       { label: 'Onder speelt diagonaal naar zijn linkerkant, naar de speler links, en volgt zijn bal', ms: 1100, ball: 'p1', moves: { p5: [86, 100], p3: [160, 142] } },
       { label: 'Links speelt recht door het vierkant naar rechts en loopt naar de kegel boven', ms: 1100, ball: 'p2', moves: { p1: [160, 44], p5: [100, 100] } },
       { label: 'Rechts speelt diagonaal naar zijn linkerkant, naar de speler onder, en volgt zijn bal', ms: 1100, ball: 'p3', moves: { p2: [160, 156], p6: [220, 100] } },
+    ],
+  },
+  // Passen door het vierkant: kaatsen rond het vierkant
+  psquare2: {
+    beats: [
+      { label: 'A speelt in op B; C vertrekt onder en loopt buitenom naar rechtsboven', ms: 900, ball: 'b', moves: { c: [206, 120], d: [160, 144] } },
+      { label: 'B kaatst terug naar A', ms: 800, ball: 'a', moves: { c: [194, 70] } },
+      { label: 'A speelt in op C; B sluit aan achter A', ms: 800, ball: 'c', moves: { b: [160, 42] } },
+      { label: 'C kaatst terug naar A en loopt meteen naar rechtsonder', ms: 900, ball: 'a', moves: { c: [194, 130] } },
+      { label: 'A speelt door het vierkant naar D en loopt naar linksonder; B schuift op', ms: 1000, ball: 'd', moves: { a: [112, 96], b: [160, 56] } },
+      { label: 'D speelt in op C', ms: 800, ball: 'c', moves: { a: [126, 130] } },
+      { label: 'C kaatst terug naar D', ms: 700, ball: 'd' },
+      { label: 'C sluit aan achter D; D speelt in op A', ms: 900, ball: 'a', moves: { c: [160, 158] } },
+      { label: 'A kaatst terug naar D en loopt naar linksboven', ms: 900, ball: 'd', moves: { a: [126, 70] } },
+      {
+        label: 'D speelt door het vierkant naar boven: alles begint opnieuw',
+        ms: 1000,
+        ball: 'b',
+        labels: { a: 'B', b: 'A', c: 'D', d: 'C' },
+      },
+    ],
+  },
+  // Passen door het vierkant: via het midden
+  psquare3: {
+    beats: [
+      { label: 'Rechts loopt het vierkant in, naar het midden', ms: 800, ball: 'p1', moves: { p2: [160, 100] } },
+      { label: 'Boven speelt in op de middenspeler en volgt met een loopactie naar het midden', ms: 900, ball: 'p2', moves: { p1: [160, 72] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar links, en loopt door naar de kegel onder; boven loopt het midden in', ms: 1100, ball: 'p4', moves: { p2: [160, 156], p1: [160, 100] } },
+      { label: 'Links speelt in op de middenspeler en volgt met een loopactie naar het midden', ms: 900, ball: 'p1', moves: { p4: [128, 100] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar onder, en loopt door naar de kegel rechts; links loopt het midden in', ms: 1100, ball: 'p3', moves: { p1: [220, 100], p4: [160, 100] } },
+      { label: 'Onder speelt in op de middenspeler en volgt met een loopactie naar het midden', ms: 900, ball: 'p4', moves: { p3: [160, 128], p2: [160, 142] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar rechts, en loopt door naar de kegel boven; onder loopt het midden in', ms: 1100, ball: 'p1', moves: { p4: [160, 58], p3: [160, 100] } },
+      { label: 'Rechts speelt in op de middenspeler', ms: 900, ball: 'p3' },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar boven, en loopt door naar de kegel links', ms: 1100, ball: 'p4', moves: { p3: [100, 100] } },
     ],
   },
   // Kaatsen, derde man en afwerken op doeltje
@@ -1685,12 +1719,12 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
       { label: 'C speelt door het poortje in de loop van D', ms: 900, ball: 'd', moves: { d: [238, 88] } },
       { label: 'D werkt af', ms: 600, ball: [302, 86], moves: { k: [292, 94] } },
       {
-        label: 'Doorschuiven: A naar B, B naar C, C naar D; D haalt zijn bal en sluit aan in de rij',
+        label: 'Doorschuiven: A naar C, B naar D, C naar B; D haalt zijn bal en sluit aan in de rij',
         ms: 1600,
         newBall: 'q1',
         ball: 'q1',
-        moves: { a: [200, 100], b: [140, 148], c: [120, 52], d: [52, 100], q1: [70, 100], k: [290, 100] },
-        labels: { a: 'B', b: 'C', c: 'D', d: '', q1: 'A' },
+        moves: { a: [140, 148], b: [120, 52], c: [200, 100], d: [52, 100], q1: [70, 100], k: [290, 100] },
+        labels: { a: 'C', b: 'D', c: 'B', d: '', q1: 'A' },
       },
     ],
   },

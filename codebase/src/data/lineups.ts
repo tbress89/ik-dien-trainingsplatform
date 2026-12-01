@@ -1823,7 +1823,7 @@ export const LINEUPS: Partial<Record<Variant, Lineup>> = {
     ],
     ballStart: 'p3',
   },
-  // Passen door het vierkant en diagonaal links
+  // Passen door het vierkant
   psquare: {
     actors: [
       { id: 'p1', team: 'P', x: 160, y: 142 },
@@ -1831,6 +1831,26 @@ export const LINEUPS: Partial<Record<Variant, Lineup>> = {
       { id: 'p2', team: 'P', x: 160, y: 58 },
       { id: 'p6', team: 'P', x: 160, y: 44 },
       { id: 'p3', team: 'P', x: 220, y: 100 },
+      { id: 'p4', team: 'P', x: 100, y: 100 },
+    ],
+    ballStart: 'p1',
+  },
+  // Passen door het vierkant: kaatsen rond het vierkant
+  psquare2: {
+    actors: [
+      { id: 'a', team: 'P', label: 'A', x: 160, y: 56 },
+      { id: 'b', team: 'P', label: 'B', x: 126, y: 70 },
+      { id: 'c', team: 'P', label: 'C', x: 160, y: 144 },
+      { id: 'd', team: 'P', label: 'D', x: 160, y: 158 },
+    ],
+    ballStart: 'a',
+  },
+  // Passen door het vierkant: via het midden
+  psquare3: {
+    actors: [
+      { id: 'p1', team: 'P', x: 160, y: 58 },
+      { id: 'p2', team: 'P', x: 220, y: 100 },
+      { id: 'p3', team: 'P', x: 160, y: 142 },
       { id: 'p4', team: 'P', x: 100, y: 100 },
     ],
     ballStart: 'p1',
