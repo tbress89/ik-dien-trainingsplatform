@@ -105,6 +105,7 @@ export const RECOMMENDED: string[] = [
   //     bepaald niveau.
   'press', // Druk zetten in blok 6 tegen 4
   'sgswap', // Wisselend overtal: 6 tegen 4 op grote doelen
+  'sglead', // Voorsprong verdedigen: 7 tegen 5 tegen een laag blok
   'fcorner', // Hoekschoppen: aanvallen en verdedigen
   'fturn', // Aannemen en draaien: de spits met de rug naar doel
   'prline', // Verdedigen als lijn: samen opschuiven

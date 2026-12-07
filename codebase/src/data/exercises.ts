@@ -187,7 +187,8 @@ export type Variant =
   | 'psquare'
   | 'psquare2'
   | 'psquare3'
-  | 'fshoot';
+  | 'fshoot'
+  | 'sglead';
 
 export type ExerciseType = 'Warming-up' | 'Technisch' | 'Tactisch' | 'Fysiek' | 'Partijvorm';
 
@@ -4293,6 +4294,29 @@ export const EXERCISES: Exercise[] = [
       { name: 'Groot doel', qty: '1' },
       { name: 'Kegels', qty: '2 (of poppen)' },
       { name: 'Ballen', qty: '12' },
+    ],
+  },
+  {
+    id: 'sglead',
+    title: 'Voorsprong verdedigen: 7 tegen 5 tegen een laag blok',
+    variant: 'sglead',
+    type: 'Partijvorm',
+    phase: 'Verdedigen',
+    themes: ['Positiespel', 'Omschakelen'],
+    ages: ['U10–13', 'U14–15', 'U16–21'],
+    ageLabel: 'U12 – U21',
+    diff: 2,
+    pmin: 12,
+    players: '12 + 2 K',
+    playersDetail: '(7 + 5 + 2 K)',
+    min: 20,
+    intensity: 4,
+    field: '50 × 40 m',
+    materials: [
+      { name: 'Grote doelen', qty: '2' },
+      { name: 'Hesjes', qty: '7' },
+      { name: 'Ballen', qty: '10' },
+      { name: 'Kegels', qty: '8' },
     ],
   },
 ];

@@ -691,6 +691,16 @@ export function Pitch({ variant, step = Infinity, hideActors = false }: Props) {
       Pass(246, 90, 300, 86, 4),
       LINEUP,
     ],
+    sglead: [
+      Box(28, 30, 264, 140), Line(160, 30, 160, 170, true),
+      Goal(22, 80, 8, 40), Goal(290, 80, 8, 40),
+      Pass(166, 98, 208, 74, 1),
+      Pass(220, 68, 228, 54, 1),
+      ORun('M232 118 Q204 142 172 142', 2),
+      Pass(230, 94, 174, 136, 2),
+      Run('M116 138 Q132 144 150 142', 2),
+      LINEUP,
+    ],
     sgswap: [
       Box(28, 24, 264, 124), Line(160, 24, 160, 148),
       Box(110, 152, 100, 22, ZONE),

@@ -1804,6 +1804,26 @@ export const LINEUPS: Partial<Record<Variant, Lineup>> = {
     ballStart: 'a',
   },
   // Wisselend overtal: 6 tegen 4 op grote doelen
+  // Voorsprong verdedigen: 7 tegen 5 tegen een laag blok
+  sglead: {
+    actors: [
+      { id: 'kp', team: 'P', label: 'K', x: 40, y: 100 },
+      { id: 'p1', team: 'P', x: 110, y: 66 },
+      { id: 'p2', team: 'P', x: 110, y: 134 },
+      { id: 'p3', team: 'P', x: 160, y: 100 },
+      { id: 'p4', team: 'P', x: 232, y: 48 },
+      { id: 'p5', team: 'P', x: 232, y: 152 },
+      { id: 'p6', team: 'P', x: 214, y: 72 },
+      { id: 'p7', team: 'P', x: 214, y: 128 },
+      { id: 'ko', team: 'O', label: 'K', x: 282, y: 100 },
+      { id: 'o1', team: 'O', x: 258, y: 74 },
+      { id: 'o2', team: 'O', x: 258, y: 100 },
+      { id: 'o3', team: 'O', x: 258, y: 126 },
+      { id: 'o4', team: 'O', x: 234, y: 88 },
+      { id: 'o5', team: 'O', x: 234, y: 112 },
+    ],
+    ballStart: 'p3',
+  },
   sgswap: {
     actors: [
       { id: 'kp', team: 'P', label: 'K', x: 40, y: 100 },

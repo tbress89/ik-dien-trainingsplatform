@@ -5866,4 +5866,34 @@ export const EXERCISE_DETAILS: Record<string, ExerciseDetail> = {
       youtube: { id: '-wkMcz5WuKI' },
     },
   },
+  sglead: {
+    summary:
+      'Een ploeg in overtal speelt tegen een ploeg in ondertal die de partij begint met een voorsprong van 3-0. Het ondertal verdedigt die voorsprong met een laag, compact blok en een goed georganiseerde restverdediging; het overtal moet geduldig door dat blok heen voetballen om de achterstand goed te maken.',
+    steps: [
+      { title: 'Opstelling.', text: 'Zet een veld van ongeveer 50 × 40 meter uit met een groot doel en een keeper aan elke kant. Ploeg A speelt met zeven, ploeg B met vijf. Ploeg A begint aan de bal; ploeg B staat al met 3-0 voor.' },
+      { title: 'Ondertal: voorsprong verdedigen.', text: 'Ploeg B zakt in en verdedigt in een laag, compact blok voor het eigen doel: kleine afstanden tussen de linies, centrum dicht en samen naar de balkant schuiven. Bij balwinst mag ploeg B counteren, maar er blijven altijd minstens twee spelers achter de bal als restverdediging.' },
+      { title: 'Overtal: de achterstand ophalen.', text: 'Ploeg A moet het blok openspelen: snel de bal laten rondgaan, de breedte gebruiken en spelers tussen de linies vinden. Ploeg A houdt zelf ook twee spelers achter de bal, zodat een counter van ploeg B meteen opgevangen wordt. Na een doelpunt of uitbal herneemt de keeper van ploeg A.' },
+      { title: 'Ritme.', text: 'Speel 3 reeksen van 5 minuten met 2 minuten rust, telkens opnieuw vanaf 3-0. Wissel na elke reeks een paar spelers tussen de ploegen, zodat iedereen ook in het blok verdedigt.' },
+    ],
+    easier: 'Begin met 2-0 of speel 7 tegen 4, zodat het overtal groter is en het blok sneller openbreekt.',
+    harder: 'Speel 6 tegen 5, of laat het overtal maximaal twee keer na elkaar raken.',
+    objectives: ['Een voorsprong verdedigen', 'Compact verdedigen in een laag blok', 'Restverdediging bij balverlies', 'Een gesloten blok openspelen'],
+    coaching: [
+      'Blok: kort op elkaar, eerst het centrum dicht en samen naar de balkant schuiven.',
+      'Bij balwinst: alleen counteren als de restverdediging staat.',
+      'Overtal: laat de bal snel rondgaan tot er een gat in het blok valt.',
+      'Overtal: houd twee spelers achter de bal tegen de counter.',
+    ],
+    diagramSteps: [
+      ['Organisatie', 'Ploeg A speelt met zeven tegen vijf; ploeg B staat 3-0 voor en zakt in een laag blok'],
+      ['Overtal aanvallen', 'Ploeg A laat de bal rondgaan en zoekt een opening in het blok'],
+      ['Omschakelen', 'Ploeg B wint de bal en countert; de restverdediging van ploeg A vangt de counter op'],
+    ],
+    related: [
+      { id: 'rondo', fit: 'Als warming-up' },
+      { id: 'press', fit: 'Zelfde thema' },
+      { id: 'sgswap', fit: 'Kern' },
+      { id: 'game', fit: 'Als afsluiter' },
+    ],
+  },
 };

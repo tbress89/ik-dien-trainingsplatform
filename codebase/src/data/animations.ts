@@ -1593,6 +1593,26 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
     ],
   },
   // Wisselend overtal: 6 tegen 4 op grote doelen
+  // Voorsprong verdedigen: 7 tegen 5 tegen een laag blok
+  sglead: {
+    beats: [
+      { label: 'Ploeg A speelt in tussen de linies; het blok van ploeg B schuift mee', ms: 1000, ball: 'p6', moves: { o4: [230, 80], o5: [236, 104], o1: [256, 70] } },
+      { label: 'De bal gaat naar de flank; het blok schuift samen naar de balkant', ms: 1000, ball: 'p4', moves: { o1: [250, 58], o2: [258, 88], o3: [262, 114], o4: [226, 70], o5: [240, 98] } },
+      { label: 'Ploeg A speelt in, maar het compacte blok onderschept', ms: 900, ball: 'o4', moves: { p4: [232, 50], p6: [212, 82], o4: [224, 84] } },
+      { label: 'Ploeg B countert; de restverdediging van ploeg A sluit aan', ms: 1100, ball: 'o5', moves: { o5: [172, 142], p2: [140, 140], p1: [130, 100], p3: [168, 110] } },
+      { label: 'De restverdediging wint de bal terug', ms: 800, ball: 'p2', moves: { p2: [158, 142] } },
+      {
+        label: 'Ploeg B zakt terug in het blok; ploeg A begint opnieuw',
+        ms: 1500,
+        newBall: 'p3',
+        ball: 'p3',
+        moves: {
+          p1: [110, 66], p2: [110, 134], p3: [160, 100], p4: [232, 48], p6: [214, 72],
+          o1: [258, 74], o2: [258, 100], o3: [258, 126], o4: [234, 88], o5: [234, 112], ko: [282, 100],
+        },
+      },
+    ],
+  },
   sgswap: {
     beats: [
       { label: 'Ploeg B speelt in overtal: 6 tegen 4', ms: 900, ball: 'p4', moves: { o4: [168, 66], o3: [214, 100] } },
