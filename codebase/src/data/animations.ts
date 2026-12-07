@@ -1656,20 +1656,20 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
   // Passen door het vierkant: kaatsen rond het vierkant
   psquare2: {
     beats: [
-      { label: 'A speelt in op B; C vertrekt onder en loopt buitenom naar rechtsboven', ms: 900, ball: 'b', moves: { c: [206, 120], d: [160, 144] } },
+      { label: 'A speelt in op B; C vertrekt onder en loopt buitenom naar rechtsboven; D en F schuiven op', ms: 900, ball: 'b', moves: { c: [206, 120], d: [160, 144], f: [160, 158] } },
       { label: 'B kaatst terug naar A', ms: 800, ball: 'a', moves: { c: [194, 70] } },
-      { label: 'A speelt in op C; B sluit aan achter A', ms: 800, ball: 'c', moves: { b: [160, 42] } },
+      { label: 'A speelt in op C; B sluit aan in de rij boven', ms: 800, ball: 'c', moves: { b: [174, 40] } },
       { label: 'C kaatst terug naar A en loopt meteen naar rechtsonder', ms: 900, ball: 'a', moves: { c: [194, 130] } },
-      { label: 'A speelt door het vierkant naar D en loopt naar linksonder; B schuift op', ms: 1000, ball: 'd', moves: { a: [112, 96], b: [160, 56] } },
+      { label: 'A speelt door het vierkant naar D en loopt naar linksonder; E en B schuiven op', ms: 1000, ball: 'd', moves: { a: [112, 96], e: [160, 56], b: [160, 42] } },
       { label: 'D speelt in op C', ms: 800, ball: 'c', moves: { a: [126, 130] } },
       { label: 'C kaatst terug naar D', ms: 700, ball: 'd' },
-      { label: 'C sluit aan achter D; D speelt in op A', ms: 900, ball: 'a', moves: { c: [160, 158] } },
+      { label: 'C sluit aan in de rij onder; D speelt in op A', ms: 900, ball: 'a', moves: { c: [174, 162] } },
       { label: 'A kaatst terug naar D en loopt naar linksboven', ms: 900, ball: 'd', moves: { a: [126, 70] } },
       {
-        label: 'D speelt door het vierkant naar boven: alles begint opnieuw',
+        label: 'D speelt door het vierkant naar E boven: alles begint opnieuw',
         ms: 1000,
-        ball: 'b',
-        labels: { a: 'B', b: 'A', c: 'D', d: 'C' },
+        ball: 'e',
+        labels: { e: 'A', b: 'E', a: 'B', d: 'C', f: 'D', c: 'F' },
       },
     ],
   },

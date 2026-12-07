@@ -1859,9 +1859,11 @@ export const LINEUPS: Partial<Record<Variant, Lineup>> = {
   psquare2: {
     actors: [
       { id: 'a', team: 'P', label: 'A', x: 160, y: 56 },
+      { id: 'e', team: 'P', label: 'E', x: 160, y: 42 },
       { id: 'b', team: 'P', label: 'B', x: 126, y: 70 },
       { id: 'c', team: 'P', label: 'C', x: 160, y: 144 },
       { id: 'd', team: 'P', label: 'D', x: 160, y: 158 },
+      { id: 'f', team: 'P', label: 'F', x: 174, y: 162 },
     ],
     ballStart: 'a',
   },

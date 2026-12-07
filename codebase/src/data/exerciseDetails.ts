@@ -5668,17 +5668,17 @@ export const EXERCISE_DETAILS: Record<string, ExerciseDetail> = {
       },
       {
         name: 'Kaatsen',
-        text: 'Alleen boven en onder staat een rij. A (boven) kaatst met B linksboven het vierkant, terwijl C van onder naar rechtsboven loopt; daarna kaatst A met C en speelt hij door het vierkant naar D. B sluit aan achter A, C loopt door naar rechtsonder en A naar linksonder. Onder gebeurt hetzelfde: D kaatst met C (die daarna aansluit achter D) en met A, die naar linksboven loopt, en D speelt door het vierkant naar boven.',
+        text: 'Zes spelers en alleen boven en onder een rij: boven A en E, onder C, D en F, en B linksboven het vierkant. A (boven) kaatst met B, terwijl C van onder naar rechtsboven loopt; daarna kaatst A met C en speelt hij door het vierkant naar D. B sluit aan in de rij boven, C loopt door naar rechtsonder en A naar linksonder. Onder gebeurt hetzelfde: D kaatst met C (die daarna aansluit in de rij onder) en met A, die naar linksboven loopt, en D speelt door het vierkant naar E boven.',
         variant: 'psquare2',
         videoStart: 42,
         diagramSteps: [
-          ['Organisatie', 'A boven met de bal, B linksboven het vierkant, C en D onder'],
+          ['Organisatie', 'A en E boven met de bal, B linksboven het vierkant, C, D en F onder'],
           ['Kaatsen met B', 'A kaatst met B; C loopt van onder naar rechtsboven'],
-          ['Kaatsen met C', 'A kaatst met C; B sluit aan achter A'],
+          ['Kaatsen met C', 'A kaatst met C; B sluit aan in de rij boven'],
           ['Door het vierkant', 'A speelt door het vierkant naar D en loopt naar linksonder; C loopt naar rechtsonder'],
-          ['Onder kaatsen met C', 'D kaatst met C, die daarna aansluit achter D'],
+          ['Onder kaatsen met C', 'D kaatst met C, die daarna aansluit in de rij onder'],
           ['Onder kaatsen met A', 'D kaatst met A, die naar linksboven loopt'],
-          ['Door het vierkant', 'D speelt door het vierkant naar boven, en alles begint opnieuw'],
+          ['Door het vierkant', 'D speelt door het vierkant naar E boven, en alles begint opnieuw'],
         ],
       },
       {
