@@ -1711,6 +1711,21 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
       },
     ],
   },
+  // Shoot-out tegen de klok
+  fshoot: {
+    beats: [
+      { label: 'Signaal: de speler vertrekt en dribbelt met snelheid op', ms: 1200, ball: 'p1', moves: { p1: [196, 96], k: [282, 100] } },
+      { label: 'De keeper komt uit; de speler blijft opdribbelen', ms: 900, ball: 'p1', moves: { p1: [242, 98], k: [270, 100] } },
+      { label: 'Afwerken voor de tijd om is', ms: 600, ball: [302, 112], moves: { k: [272, 106] } },
+      {
+        label: 'De speler haalt zijn bal en sluit achteraan aan; de volgende is aan de beurt',
+        ms: 1500,
+        newBall: 'q1',
+        ball: 'q1',
+        moves: { p1: [78, 100], q1: [110, 100], q2: [94, 100], k: [290, 100] },
+      },
+    ],
+  },
   // Derde man en afwerken op groot doel
   fthird: {
     beats: [

@@ -661,6 +661,14 @@ export function Pitch({ variant, step = Infinity, hideActors = false }: Props) {
       Pass(262, 116, 300, 116, 5),
       LINEUP,
     ],
+    fshoot: [
+      Goal(304, 82, 8, 36),
+      Cone(120, 78), Cone(120, 122),
+      Run('M124 100 Q190 92 240 98', 1),
+      ORun('M286 100 L270 100', 1),
+      Pass(248, 100, 300, 110, 2),
+      LINEUP,
+    ],
     fthird2: [
       Goal(304, 82, 8, 36),
       Cone(200, 80), Cone(200, 120),

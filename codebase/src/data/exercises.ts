@@ -186,7 +186,8 @@ export type Variant =
   | 'pzigzag'
   | 'psquare'
   | 'psquare2'
-  | 'psquare3';
+  | 'psquare3'
+  | 'fshoot';
 
 export type ExerciseType = 'Warming-up' | 'Technisch' | 'Tactisch' | 'Fysiek' | 'Partijvorm';
 
@@ -4248,6 +4249,28 @@ export const EXERCISES: Exercise[] = [
       { name: 'Groot doel', qty: '1' },
       { name: 'Kegels', qty: '1 (of een pop)' },
       { name: 'Ballen', qty: '12' },
+    ],
+  },
+  {
+    id: 'fshoot',
+    title: 'Shoot-out tegen de klok',
+    variant: 'fshoot',
+    type: 'Technisch',
+    phase: 'Aanvallen',
+    themes: ['Afwerken'],
+    ages: ['U6–9', 'U10–13', 'U14–15', 'U16–21'],
+    ageLabel: 'U8 – U21',
+    diff: 1,
+    pmin: 4,
+    players: '4–10 + K',
+    playersDetail: '(rij + K)',
+    min: 15,
+    intensity: 4,
+    field: '30 × 30 m',
+    materials: [
+      { name: 'Groot doel', qty: '1' },
+      { name: 'Kegels', qty: '2' },
+      { name: 'Ballen', qty: '10' },
     ],
   },
   {

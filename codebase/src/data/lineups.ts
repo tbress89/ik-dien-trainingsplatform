@@ -1879,6 +1879,16 @@ export const LINEUPS: Partial<Record<Variant, Lineup>> = {
     ],
     ballStart: 'a',
   },
+  // Shoot-out tegen de klok
+  fshoot: {
+    actors: [
+      { id: 'p1', team: 'P', x: 110, y: 100 },
+      { id: 'q1', team: 'P', x: 94, y: 100 },
+      { id: 'q2', team: 'P', x: 78, y: 100 },
+      { id: 'k', team: 'O', label: 'K', x: 290, y: 100 },
+    ],
+    ballStart: 'p1',
+  },
   // Derde man en afwerken op groot doel
   fthird: {
     actors: [

@@ -5777,6 +5777,36 @@ export const EXERCISE_DETAILS: Record<string, ExerciseDetail> = {
       { id: 'fgame', fit: 'Als afsluiter' },
     ],
   },
+  fshoot: {
+    summary:
+      'Een speler start met de bal op een vaste afstand van het doel en moet binnen een vast aantal seconden scoren tegen de keeper. Traint opdribbelen met snelheid, de 1 tegen 1 met de keeper en afwerken onder tijdsdruk.',
+    steps: [
+      { title: 'Opstelling.', text: 'Zet een groot doel met keeper. Leg met twee kegels een startlijn op 25 meter van het doel (voor de jongste spelers 15 à 20 meter). Achter de startlijn staat de rij met ballen.' },
+      { title: 'Shoot-out.', text: 'Op het signaal van de trainer vertrekt de eerste speler met de bal en moet hij binnen 6 seconden scoren (voor de jongste spelers 8 seconden). De trainer telt hardop af. De keeper mag uitkomen; de speler kiest zelf: schieten of de keeper omspelen. Na een redding, een bal naast of als de tijd om is, is de beurt voorbij.' },
+      { title: 'Wedstrijd.', text: 'Speel met twee ploegen om beurt. Elke goal binnen de tijd is een punt; wie na de tijd scoort, krijgt niets. Na zijn beurt haalt de speler zijn bal op en sluit hij achteraan aan in de rij.' },
+      { title: 'Ritme.', text: 'Speel 3 reeksen van 4 minuten met 1 minuut rust, en wissel de keeper na elke reeks.' },
+    ],
+    easier: 'Verklein de afstand of geef meer tijd, en laat de keeper op zijn lijn blijven tot de speler binnen de 16 meter is.',
+    harder: 'Vergroot de afstand of geef maar 5 seconden, of laat een verdediger 3 meter achter de speler starten die hem mag inlopen.',
+    objectives: ['Opdribbelen met snelheid', '1 tegen 1 met de keeper', 'Kiezen: schieten of omspelen', 'Afwerken onder tijdsdruk'],
+    coaching: [
+      'Eerste balcontact vooruit: neem meteen meters.',
+      'Kijk op tijdens het opdribbelen: waar staat de keeper?',
+      'Komt de keeper uit? Schiet vroeg of speel hem om.',
+      'Blijf rustig in de afwerking: binnen de tijd, maar niet overhaast.',
+    ],
+    diagramSteps: [
+      ['Organisatie', 'De rij met ballen aan de startlijn, de keeper in doel'],
+      ['Opdribbelen', 'Op het signaal dribbelt de speler met snelheid op; de keeper komt uit'],
+      ['Afwerken', 'De speler werkt af voor de tijd om is'],
+    ],
+    related: [
+      { id: 'dbox', fit: 'Als warming-up' },
+      { id: 'fin', fit: 'Zelfde thema' },
+      { id: 'fthird', fit: 'Als vervolg' },
+      { id: 'fgame', fit: 'Als afsluiter' },
+    ],
+  },
   fthird: {
     summary:
       'A speelt in op B, die kort komt en aflegt naar C. Ondertussen maakt D de loopactie van de derde man, en C stuurt hem met een steekpass door een poortje van poppen naar doel. Traint de derde-mancombinatie richting doel: afleggen, de steekpass in de loop en afwerken.',
