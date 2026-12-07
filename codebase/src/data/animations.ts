@@ -1676,15 +1676,14 @@ const BEATS: Partial<Record<Variant, { beats: AnimBeat[] }>> = {
   // Passen door het vierkant: via het midden
   psquare3: {
     beats: [
-      { label: 'Rechts loopt het vierkant in, naar het midden', ms: 800, ball: 'p1', moves: { p2: [160, 100] } },
-      { label: 'Boven speelt in op de middenspeler en volgt met een loopactie naar het midden', ms: 900, ball: 'p2', moves: { p1: [160, 72] } },
-      { label: 'De middenspeler speelt naar zijn linkerkant, naar links, en loopt door naar de kegel onder; boven loopt het midden in', ms: 1100, ball: 'p4', moves: { p2: [160, 156], p1: [160, 100] } },
-      { label: 'Links speelt in op de middenspeler en volgt met een loopactie naar het midden', ms: 900, ball: 'p1', moves: { p4: [128, 100] } },
-      { label: 'De middenspeler speelt naar zijn linkerkant, naar onder, en loopt door naar de kegel rechts; links loopt het midden in', ms: 1100, ball: 'p3', moves: { p1: [220, 100], p4: [160, 100] } },
-      { label: 'Onder speelt in op de middenspeler en volgt met een loopactie naar het midden', ms: 900, ball: 'p4', moves: { p3: [160, 128], p2: [160, 142] } },
-      { label: 'De middenspeler speelt naar zijn linkerkant, naar rechts, en loopt door naar de kegel boven; onder loopt het midden in', ms: 1100, ball: 'p1', moves: { p4: [160, 58], p3: [160, 100] } },
-      { label: 'Rechts speelt in op de middenspeler', ms: 900, ball: 'p3' },
-      { label: 'De middenspeler speelt naar zijn linkerkant, naar boven, en loopt door naar de kegel links', ms: 1100, ball: 'p4', moves: { p3: [100, 100] } },
+      { label: 'Onder, recht tegenover de bal, loopt het vierkant in en krijgt de bal van boven', ms: 1000, ball: 'p3', moves: { p3: [160, 100], p5: [160, 142] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar links, en loopt rechtdoor naar boven, waar hij aansluit', ms: 1100, ball: 'p4', moves: { p3: [178, 48] } },
+      { label: 'Rechts, recht tegenover de bal, loopt het vierkant in en krijgt de bal van links', ms: 1000, ball: 'p2', moves: { p2: [160, 100], p6: [220, 100] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar onder, en loopt rechtdoor naar links, waar hij aansluit', ms: 1100, ball: 'p5', moves: { p2: [88, 82] } },
+      { label: 'Boven, recht tegenover de bal, loopt het vierkant in en krijgt de bal van onder', ms: 1000, ball: 'p1', moves: { p1: [160, 100], p3: [160, 58] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar rechts, en loopt rechtdoor naar onder, waar hij aansluit', ms: 1100, ball: 'p6', moves: { p1: [142, 152] } },
+      { label: 'Links, recht tegenover de bal, loopt het vierkant in en krijgt de bal van rechts', ms: 1000, ball: 'p4', moves: { p4: [160, 100], p2: [100, 100] } },
+      { label: 'De middenspeler speelt naar zijn linkerkant, naar boven, en loopt rechtdoor naar rechts, waar hij aansluit', ms: 1100, ball: 'p3', moves: { p4: [232, 118] } },
     ],
   },
   // Kaatsen, derde man en afwerken op doeltje

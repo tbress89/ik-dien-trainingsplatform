@@ -623,11 +623,10 @@ export function Pitch({ variant, step = Infinity, hideActors = false }: Props) {
     ],
     psquare3: [
       Cone(144, 84), Cone(176, 84), Cone(144, 116), Cone(176, 116),
-      Run('M212 100 L170 100', 1),
-      Pass(154, 66, 158, 92, 2),
-      Pass(156, 100, 108, 100, 3),
-      Run('M168 108 Q176 140 170 152', 3),
-      Run('M168 66 Q176 80 166 92', 3),
+      Run('M166 134 L166 106', 1),
+      Pass(154, 66, 158, 96, 1),
+      Pass(152, 102, 108, 100, 2),
+      Run('M170 96 Q182 74 178 56', 2),
       LINEUP,
     ],
     pzigzag: [
