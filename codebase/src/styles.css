@@ -4524,10 +4524,23 @@ a:focus-visible,
   font-weight: 600;
   color: var(--ink-2);
 }
+.schedule-select {
+  position: relative;
+  display: flex;
+}
+.schedule-select-arrow {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
 .schedule-team select {
+  appearance: none;
   height: 44px;
   min-width: 200px;
-  padding: 0 12px;
+  padding: 0 42px 0 14px;
   border: 1px solid var(--line-strong);
   border-radius: 12px;
   background: var(--card);
@@ -4773,6 +4786,7 @@ a:focus-visible,
   .schedule-team {
     flex: 1;
   }
+  .schedule-select,
   .schedule-team select {
     flex: 1;
     min-width: 0;

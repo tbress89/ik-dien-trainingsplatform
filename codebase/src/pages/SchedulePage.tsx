@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
+import { ChevronDownIcon } from '../components/icons';
 import {
   BLOCK_TYPES,
   DAYS,
@@ -194,14 +195,17 @@ export function SchedulePage() {
       <div className="schedule-controls">
         <label className="schedule-team">
           <span>Toon ploeg</span>
-          <select value={team} onChange={(e) => setTeam(e.target.value)}>
-            <option value={ALL}>Alle ploegen</option>
-            {TEAMS.map((t) => (
-              <option key={t} value={t}>
-                {t}
-              </option>
-            ))}
-          </select>
+          <span className="schedule-select">
+            <select value={team} onChange={(e) => setTeam(e.target.value)}>
+              <option value={ALL}>Alle ploegen</option>
+              {TEAMS.map((t) => (
+                <option key={t} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+            <ChevronDownIcon size={16} className="schedule-select-arrow" />
+          </span>
         </label>
         <ul className="schedule-legend" aria-label="Legende">
           {BLOCK_TYPES.map((t) => (
