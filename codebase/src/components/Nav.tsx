@@ -1,6 +1,7 @@
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useAuth } from '../data/auth';
 import { TRAINING_BUILDER } from '../features';
+import { UserIcon } from './icons';
 
 export function Nav() {
   const { enabled, user } = useAuth();
@@ -27,11 +28,19 @@ export function Nav() {
             Trainingen
             {!TRAINING_BUILDER && <span className="soon-badge">Binnenkort</span>}
           </NavLink>
+          <NavLink to="/schema">Schema</NavLink>
         </nav>
       </div>
       {enabled && (
         <Link to="/account" className={`nav-account${user ? ' signed-in' : ''}`} aria-label={user ? `Account (${user.email})` : 'Inloggen'}>
-          {user ? (user.email?.[0] ?? '?').toUpperCase() : 'Inloggen'}
+          {user ? (
+            (user.email?.[0] ?? '?').toUpperCase()
+          ) : (
+            <>
+              <UserIcon size={18} className="nav-account-icon" />
+              <span className="nav-account-text">Inloggen</span>
+            </>
+          )}
         </Link>
       )}
     </header>

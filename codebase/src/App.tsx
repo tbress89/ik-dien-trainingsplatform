@@ -14,6 +14,7 @@ import { DetailPage } from './pages/DetailPage';
 import { ExercisesPage } from './pages/ExercisesPage';
 import { GivePage } from './pages/GivePage';
 import { PrintPage } from './pages/PrintPage';
+import { SchedulePage } from './pages/SchedulePage';
 import { SharedPage } from './pages/SharedPage';
 import { TrainingsPage } from './pages/TrainingsPage';
 
@@ -50,6 +51,7 @@ export function App() {
             <Route path="/trainingen/:id" element={TRAINING_BUILDER ? <BuilderPage /> : <ComingSoonPage />} />
             <Route path="/trainingen/:id/afdrukken" element={TRAINING_BUILDER ? <PrintPage /> : <ComingSoonPage />} />
             <Route path="/trainingen/:id/geven" element={TRAINING_BUILDER ? <GivePage /> : <ComingSoonPage />} />
+            <Route path="/schema" element={<SchedulePage />} />
             {supabase && <Route path="/account" element={<AccountPage />} />}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
