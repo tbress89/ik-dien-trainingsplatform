@@ -114,6 +114,30 @@ export function sessionTime(block: ScheduleBlock, blocks: ScheduleBlock[]): [str
   return [start, end];
 }
 
+/** Where a block meets another part of its session, so the grid can draw the two as one shape. */
+export interface Join {
+  /** The edge of this block that meets the other part. */
+  edge: 'top' | 'bottom';
+  /** True when this block is the narrower (or, at equal width, shorter) part: it covers the other's edge. */
+  covers: boolean;
+  /** For the part that's covered: which corners of that edge lie under the narrower part. */
+  side: Half | 'both';
+}
+
+export function joinsOf(block: ScheduleBlock, blocks: ScheduleBlock[]): Join[] {
+  const width = (b: ScheduleBlock) => (b.half ? 1 : 2);
+  return blocks
+    .filter((o) => o !== block && o.day === block.day && o.pitch === block.pitch && o.label === block.label)
+    .flatMap((o): Join[] => {
+      const edge = o.end === block.start ? 'top' : o.start === block.end ? 'bottom' : null;
+      if (!edge) return [];
+      const covers =
+        width(block) < width(o) || (width(block) === width(o) && length(block) < length(o)) || (width(block) === width(o) && length(block) === length(o) && edge === 'top');
+      const narrow = covers ? block : o;
+      return [{ edge, covers, side: width(block) === width(o) ? 'both' : (narrow.half ?? 'both') }];
+    });
+}
+
 /** Sort key for team names: youth by age (MU13 right after U13), then Dames, Heren and Keepers. */
 function teamRank(team: string): number {
   const youth = /^(M)?U(\d+)/.exec(team);

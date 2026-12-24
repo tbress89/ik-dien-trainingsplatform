@@ -5,6 +5,7 @@ import {
   PITCHES,
   SCHEDULE,
   isContinuation,
+  joinsOf,
   sessionTime,
   sessionsOf,
   teamsOf,
@@ -81,6 +82,14 @@ describe('schedule helpers', () => {
     expect(isContinuation(whole, [whole, half])).toBe(false);
     expect(isContinuation(half, [whole, half])).toBe(true);
     expect(sessionTime(whole, [whole, half])).toEqual(['18:00', '19:15']);
+  });
+
+  it('joins the parts of a session: the narrow part covers the edge, the wide part squares the corner under it', () => {
+    const whole = block({ end: '18:45' });
+    const half = block({ start: '18:45', end: '19:15', half: 'rechts' });
+    expect(joinsOf(half, [whole, half])).toEqual([{ edge: 'top', covers: true, side: 'rechts' }]);
+    expect(joinsOf(whole, [whole, half])).toEqual([{ edge: 'bottom', covers: false, side: 'rechts' }]);
+    expect(joinsOf(block({ day: 'ma' }), [whole, half])).toEqual([]);
   });
 
   it('merges the parts of a session in a team list', () => {

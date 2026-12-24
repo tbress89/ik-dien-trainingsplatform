@@ -9,6 +9,7 @@ import {
   dayRange,
   formatTime,
   isContinuation,
+  joinsOf,
   placeLabel,
   sessionTime,
   sessionsOf,
@@ -38,6 +39,21 @@ function saveTeam(team: string) {
   } catch {
     // Private mode or storage switched off: the choice then lasts for this visit only.
   }
+}
+
+/**
+ * Classes that join a block to the other part of its session: the narrower part loses its border and rounded
+ * corners on the shared edge and overlaps the wider part's border; the wider part squares the corners under it.
+ */
+function joinClasses(b: ScheduleBlock, blocks: ScheduleBlock[]): string {
+  return joinsOf(b, blocks)
+    .flatMap((j) => {
+      if (j.covers) return [`join-${j.edge}`];
+      const corners = j.side === 'both' ? ['l', 'r'] : [j.side === 'links' ? 'l' : 'r'];
+      return corners.map((c) => `square-${j.edge === 'top' ? 't' : 'b'}${c}`);
+    })
+    .map((c) => ` ${c}`)
+    .join('');
 }
 
 const TYPE_NAME = Object.fromEntries(BLOCK_TYPES.map((t) => [t.id, t.name]));
@@ -91,7 +107,7 @@ function DayGrid({ day, team }: { day: (typeof DAYS)[number]; team: string }) {
           return (
             <div
               key={`${b.start}-${b.pitch}-${b.half ?? ''}-${b.label}`}
-              className={`schedule-block type-${b.type}${team ? (hit ? ' hit' : ' dim') : ''}`}
+              className={`schedule-block type-${b.type}${joinClasses(b, blocks)}${team ? (hit ? ' hit' : ' dim') : ''}`}
               style={{ gridRow: `${row(b.start)} / ${row(b.end)}`, gridColumn: columnOf(b) }}
               aria-hidden={continuation || undefined}
             >

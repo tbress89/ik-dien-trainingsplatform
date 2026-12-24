@@ -4643,6 +4643,33 @@ a:focus-visible,
   gap: 2px;
   transition: opacity 0.15s;
 }
+/* The two parts of a session that changes width, drawn as one shape (see joinClasses). */
+.schedule-block.join-top {
+  margin-top: -2px;
+  border-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  z-index: 1;
+}
+.schedule-block.join-bottom {
+  margin-bottom: -2px;
+  border-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  z-index: 1;
+}
+.schedule-block.square-tl {
+  border-top-left-radius: 0;
+}
+.schedule-block.square-tr {
+  border-top-right-radius: 0;
+}
+.schedule-block.square-bl {
+  border-bottom-left-radius: 0;
+}
+.schedule-block.square-br {
+  border-bottom-right-radius: 0;
+}
 .schedule-block.hit {
   box-shadow: 0 0 0 2px var(--purple);
 }
